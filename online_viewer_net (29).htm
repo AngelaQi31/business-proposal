@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Compex B2C Launch Proposal - Responsive Template</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f0f4f8; /* Light blue/gray background */
+        }
+        .header-bg {
+            background-color: #1e3a8a; /* Dark Navy Blue */
+            color: white;
+        }
+        .accent-color {
+            color: #f97316; /* Vibrant Orange */
+        }
+        .section-card {
+            background-color: white;
+            border-radius: 0.75rem;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.06);
+            /* Padding adjustment for mobile/desktop */
+            padding: 1.5rem; 
+            margin-bottom: 2.5rem;
+            border-left: 4px solid #f97316; /* Accent border */
+        }
+        @media (min-width: 640px) { /* Adjust padding for tablets/desktop */
+            .section-card {
+                padding: 2rem;
+            }
+        }
+
+        .table-responsive {
+            overflow-x: auto;
+            -webkit-overflow-scrolling: touch;
+        }
+        /* Styling for all table headers */
+        .table-header {
+            background-color: #e0f2fe; /* Very light blue */
+            color: #1e3a8a; /* Dark Navy Blue text */
+            font-weight: 600;
+        }
+        /* Zebra striping for all data rows */
+        .table-data-body tr:nth-child(even) {
+            background-color: #f8fafc; /* Lighter white for striping */
+        }
+        /* Custom highlight for key cells */
+        .highlight-cell {
+            background-color: #fef3c7; /* Light Amber for attention */
+            font-weight: 600;
+            color: #b45309;
+        }
+        .total-row {
+            background-color: #bfdbfe; /* Light blue-200 */
+            font-weight: 700;
+        }
+        /* Sticky sidebar for desktop navigation */
+        .sidebar {
+            width: 280px;
+            min-height: 100vh;
+            position: fixed;
+            top: 0;
+            left: 0;
+            background-color: #1e3a8a; /* Dark Navy */
+            color: white;
+            padding: 1.5rem 0;
+            z-index: 10;
+        }
+        .sidebar-link {
+            padding: 0.75rem 1.5rem;
+            display: block;
+            border-left: 4px solid transparent;
+            transition: all 0.2s;
+            font-size: 0.95rem;
+        }
+        .sidebar-link:hover {
+            background-color: #3b82f6; /* Medium Blue on hover */
+            border-left: 4px solid #f97316; /* Orange accent */
+        }
+        /* Adjust content area margin for desktop view */
+        .content-area {
+            margin-left: 0;
+            padding: 1rem 1rem; /* Reduced padding for better mobile space utilization */
+        }
+        @media (min-width: 1024px) {
+            .content-area {
+                margin-left: 280px;
+                padding: 2rem 2.5rem; /* Standard padding for desktop */
+            }
+        }
+        /* Mobile navigation styling */
+        .mobile-nav-link {
+            transition: color 0.2s, background-color 0.2s;
+            border-radius: 9999px; /* Fully rounded buttons */
+        }
+        .mobile-nav-link:hover {
+            background-color: #fef3c7; /* Light amber on hover */
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Sticky Sidebar Navigation (Desktop Only) -->
+    <div class="sidebar hidden lg:block">
+        <div class="px-6 pb-6 border-b border-white/20">
+            <h1 class="text-2xl font-extrabold text-white">Compex B2C</h1>
+            <h2 class="text-sm font-light text-gray-300">12-Month Launch Strategy</h2>
+        </div>
+        <nav class="mt-4 space-y-1">
+            <a href="#summary" class="sidebar-link">1. Executive Summary</a>
+            <a href="#go-to-market" class="sidebar-link">2. Go-To-Market Plan</a>
+            <a href="#content-mandate" class="sidebar-link">3. Content Mandate</a>
+            <a href="#platforms" class="sidebar-link">4. Platform Readiness</a>
+            <a href="#financials" class="sidebar-link">5. Financial Plan</a>
+            <a href="#risks" class="sidebar-link">6. Critical Risk Management</a>
+        </nav>
+    </div>
+
+    <!-- Main Content Area -->
+    <div class="content-area">
+        <div class="max-w-7xl mx-auto">
+            
+            <!-- Header (Visible on Mobile/Tablet) -->
+            <header class="text-center mb-6 py-6 header-bg rounded-xl shadow-lg lg:hidden">
+                <h1 class="text-2xl font-extrabold">Compex B2C Launch</h1>
+                <h2 class="text-sm font-light mt-1">12-Month Business Proposal</h2>
+            </header>
+
+            <!-- Mobile Navigation Quick Links (Mobile Only) -->
+            <nav class="lg:hidden mb-8 px-2 py-2 bg-white shadow-md rounded-xl overflow-x-auto whitespace-nowrap flex space-x-2">
+                <a href="#summary" class="mobile-nav-link flex-shrink-0 px-3 py-1.5 text-xs font-semibold text-gray-700 accent-color border border-orange-300">💡 Summary</a>
+                <a href="#go-to-market" class="mobile-nav-link flex-shrink-0 px-3 py-1.5 text-xs font-semibold text-gray-700">🚀 GTM Plan</a>
+                <a href="#content-mandate" class="mobile-nav-link flex-shrink-0 px-3 py-1.5 text-xs font-semibold text-gray-700">🎬 Content</a>
+                <a href="#platforms" class="mobile-nav-link flex-shrink-0 px-3 py-1.5 text-xs font-semibold text-gray-700">🛒 Platforms</a>
+                <a href="#financials" class="mobile-nav-link flex-shrink-0 px-3 py-1.5 text-xs font-semibold text-gray-700">💰 Financials</a>
+                <a href="#risks" class="mobile-nav-link flex-shrink-0 px-3 py-1.5 text-xs font-semibold text-gray-700">⚠️ Risks</a>
+            </nav>
+
+
+            <!-- 1. Executive Summary -->
+            <section id="summary" class="section-card">
+                <h2 class="text-2xl sm:text-3xl font-bold mb-4 text-gray-800 border-b pb-2 flex items-center">
+                    <span class="accent-color text-3xl sm:text-4xl mr-3">💡</span> 1. Executive Summary: Building the Trust Moat
+                </h2>
+                <!-- Converted to Point Form for better readability -->
+                <ul class="list-disc ml-6 mb-6 text-gray-700 leading-relaxed space-y-2 text-sm sm:text-base">
+                    <li><span class="font-semibold">Core Challenge:</span> Mitigate risk posed by Direct China Sellers and established local brands who often utilize similar OEM hardware.</li>
+                    <li><span class="font-extrabold text-orange-600">Competitive Strategy ("Trust Moat"):</span> Position Compex as the safe, legal, and locally-supported choice in the mid-range market.</li>
+                    <li><span class="font-semibold">Leveraged Expertise:</span> Utilize Compex Technologies' reputation to serve as the internal <span class="underline">Quality Control (QC)</span> and credible spokesperson for all products.</li>
+                    <li><span class="font-semibold">Credibility Requirement:</span> Mandatory compliance with digital product certifications (SIRIM, IMDA, etc.) is fundamental.</li>
+                    <li><span class="font-semibold">Product Growth Target:</span> To ensure sustained revenue growth, a minimum of 2-3 new products must be added to the portfolio every 3 months.</li>
+                    <li><span class="font-semibold">Regional Expansion Gate:</span> Aim for a minimum of 6 items ready for sale before expansion into Country 1.</li>
+                </ul>
+
+                <h3 class="text-lg sm:text-xl font-semibold mb-3 text-gray-700">Market Positioning Matrix (Updated)</h3>
+                <div class="table-responsive">
+                    <table class="min-w-full divide-y divide-gray-200 rounded-lg overflow-hidden">
+                        <thead class="table-header">
+                            <tr>
+                                <th class="px-4 py-3 text-left text-xs uppercase tracking-wider">Competitor Archetype</th>
+                                <th class="px-4 py-3 text-left text-xs uppercase tracking-wider">Price Position</th>
+                                <th class="px-4 py-3 text-left text-xs uppercase tracking-wider">Legal Status</th>
+                                <th class="px-4 py-3 text-left text-xs uppercase tracking-wider">Compex Solution</th>
+                            </tr>
+                        </thead>
+                        <tbody class="bg-white divide-y divide-gray-200 table-data-body">
+                            <tr>
+                                <td class="px-4 py-4 whitespace-nowrap text-xs sm:text-sm font-medium text-gray-900">Direct China Sellers / Grey Market Imports</td>
+                                <td class="px-4 py-4 whitespace-nowrap text-xs sm:text-sm text-gray-500">Lowest ($)</td>
+                                <td class="px-4 py-4 whitespace-nowrap text-xs sm:text-sm text-red-500 font-medium">Non-Compliant</td>
+                                <td class="px-4 py-4 text-xs sm:text-sm text-gray-900">The Moat: Zero warranty, illegal to use, high risk, no local support.</td>
+                            </tr>
+                            <tr>
+                                <td class="px-4 py-4 whitespace-nowrap text-xs sm:text-sm font-medium text-gray-900">Established Local Brands (Major Competitors)</td>
+                                <td class="px-4 py-4 whitespace-nowrap text-xs sm:text-sm text-amber-600 font-medium">Mid-to-High ($$ - $$$)</td>
+                                <td class="px-4 py-4 whitespace-nowrap text-xs sm:text-sm text-green-600 font-medium">Fully Certified (Compliant)</td>
+                                <td class="px-4 py-4 text-xs sm:text-sm text-gray-900">Their USP: Existing Brand Name, Standard Warranty, Standard Support.</td>
+                            </tr>
+                            <tr>
+                                <td class="px-4 py-4 whitespace-nowrap text-xs sm:text-sm font-medium text-gray-900">Compex</td>
+                                <td class="px-4 py-4 whitespace-nowrap text-xs sm:text-sm highlight-cell">Mid-Range ($$)</td>
+                                <td class="px-4 py-4 whitespace-nowrap text-xs sm:text-sm text-green-600 font-medium">Fully Certified (SIRIM/IMDA)</td>
+                                <td class="px-4 py-4 text-xs sm:text-sm text-gray-900">Our USP: Local 1-Year Warranty, B2B Ready, <span class="font-bold underline">Technical Expert QC & Support.</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- 2. 12-Month Go-To-Market Plan -->
+            <section id="go-to-market" class="section-card">
+                <h2 class="text-2xl sm:text-3xl font-bold mb-4 text-gray-800 border-b pb-2 flex items-center">
+                    <span class="accent-color text-3xl sm:text-4xl mr-3">🚀</span> 2. 12-Month Go-To-Market Plan
+                </h2>
+                <p class="text-xs sm:text-sm text-gray-500 mb-4">Timeline prioritizes marketplace speed and focuses on maximizing sales and brand trust in MY/SG, followed by a phased, aggressive entry into Southeast Asian markets.</p>
+                <div class="table-responsive">
+                    <table class="min-w-full divide-y divide-gray-200 rounded-lg overflow-hidden">
+                        <thead class="table-header">
+                            <tr>
+                                <th class="px-3 py-2 text-left text-xs uppercase tracking-wider">Phase</th>
+                                <th class="px-3 py-2 text-left text-xs uppercase tracking-wider">Duration</th>
+                                <th class="px-3 py-2 text-left text-xs uppercase tracking-wider">Ecommerce Manager Core Focus</th>
+                                <th class="px-3 py-2 text-left text-xs uppercase tracking-wider">Key Milestone</th>
+                            </tr>
+                        </thead>
+                        <tbody class="bg-white divide-y divide-gray-200 table-data-body text-xs">
+                            <!-- Q1 -->
+                            <tr class="bg-gray-200"><td colspan="4" class="px-3 py-2 font-bold text-navy-800">Q1 (M1-M3): Foundation & Readiness (Product Count: 1)</td></tr>
+                            <tr>
+                                <td class="px-3 py-3 whitespace-nowrap font-medium">M1: Setup & Listings</td>
+                                <td class="px-3 py-3 whitespace-nowrap">4 Weeks</td>
+                                <td class="px-3 py-3">Set up and complete ALL listings on Shopee MY/SG & Lazada MY/SG. Hire Product Photoshoot Freelancer.</td>
+                                <td class="px-3 py-3 highlight-cell">All 4 Core Marketplaces LIVE (Listings Ready).</td>
+                            </tr>
+                            <tr>
+                                <td class="px-3 py-3 whitespace-nowrap font-medium">M2: Content Production Onboard</td>
+                                <td class="px-3 py-3 whitespace-nowrap">4 Weeks</td>
+                                <td class="px-3 py-3">Content Creator onboard. Edit photos; focus on producing <span class="font-semibold">30 video assets</span> and <span class="font-semibold">25 graphic assets</span>. Build TikTok Shop MY profile.</td>
+                                <td class="px-3 py-3">Content Bank 50% Complete.</td>
+                            </tr>
+                            <tr>
+                                <td class="px-3 py-3 whitespace-nowrap font-medium">M3: Final Audit & Prep / Product Scouting</td>
+                                <td class="px-3 py-3 whitespace-nowrap">4 Weeks</td>
+                                <td class="px-3 py-3"><span class="font-bold text-orange-600">Digital Marketer onboard.</span> Audit all four marketplaces for compliance and warranty clarity. Finalize <span class="font-semibold">minimum 25 key ad assets for immediate use</span>. Ongoing production of 50 more ad assets to be completed by M5. <span class="font-semibold">Identify 2 new products for Q2 launch.</span></td>
+                                <td class="px-3 py-3 highlight-cell">Min. 25 key ad assets finalized. TikTok Shop MY LIVE. <span class="font-bold">Product portfolio pipeline 3 items.</span></td>
+                            </tr>
+                            <!-- Q2 -->
+                            <tr class="bg-gray-200"><td colspan="4" class="px-3 py-2 font-bold text-navy-800">Q2 (M4-M6): Penetration, Scale & Regional Prep (Product Count: 3-4)</td></tr>
+                            <tr>
+                                <td class="px-3 py-3 whitespace-nowrap font-medium">M4: Launch & Sales Velocity / New Product Launch</td>
+                                <td class="px-3 py-3 whitespace-nowrap">4 Weeks</td>
+                                <td class="px-3 py-3">Official Sales Launch on marketplaces. Start E-commerce Ads (Shopee/Lazada Keyword Ads). Initiate micro-influencer reviews. <span class="font-semibold">Launch New Product #2 and #3.</span></td>
+                                <td class="px-3 py-3 highlight-cell">E-commerce Ads (Shopee/Lazada) ACTIVE. <span class="font-bold">Portfolio at 3 products.</span></td>
+                            </tr>
+                            <tr>
+                                <td class="px-3 py-3 whitespace-nowrap font-medium">M5: Performance Scaling & TikTok/Meta Ads</td>
+                                <td class="px-3 py-3 whitespace-nowrap">4 Weeks</td>
+                                <td class="px-3 py-3">Launch full performance campaigns on Meta Ads, Google Ads. <span class="font-semibold">Scale TikTok Shop Ads to drive active sales.</span> Focus on optimizing CR/CPA.</td>
+                                <td class="px-3 py-3 highlight-cell"><span class="font-bold">TikTok Shop MY/SG ACTIVE Selling.</span> Full Paid Traffic Funnel ACTIVE.</td>
+                            </tr>
+                            <tr>
+                                <td class="px-3 py-3 whitespace-nowrap font-medium">M6: Amazon Setup & Retail Expansion / Q3 Product Scouting</td>
+                                <td class="px-3 py-3 whitespace-nowrap">4 Weeks</td>
+                                <td class="px-3 py-3">Scale high-ROI campaigns. Secure "Official Store" status. <span class="font-semibold">Initiate Amazon SG and eligible Cross-Border (e.g., Amazon US/EU) setup & listings. Explore and list on 3 new online IT retail stores (e.g., ALLIT, Top IT Gadgets, TiraTech). Identify 2-3 new products for Q3 launch (Target 6 items minimum).</span></td>
+                                <td class="px-3 py-3 highlight-cell"><span class="font-bold">Amazon Listings LIVE (SG & Cross-Border).</span> 3 New Online Retail Partners Engaged.</td>
+                            </tr>
+                            <!-- Q3 & Q4 -->
+                            <tr class="bg-gray-200"><td colspan="4" class="px-3 py-2 font-bold text-navy-800">Q3 (M7-M9): Regional Focus (Country 1 Launch) (Product Count: 6+)</td></tr>
+                            <tr>
+                                <td class="px-3 py-3 whitespace-nowrap font-medium">M7: Deep Dive GTM, Partnership Pitch & Product Check</td>
+                                <td class="px-3 py-3 whitespace-nowrap">4 Weeks</td>
+                                <td class="px-3 py-3">Use 3 months of sales data to formally pitch to existing online Retail Partners in MY/SG. <span class="font-semibold">Confirm minimum 6 products are LIVE and selling.</span> Finalize GTM planning for Country 1 (IND/TH/VN/PH), identifying market with lowest entry barrier. <span class="font-semibold">Launch New Products #4, #5, #6.</span></td>
+                                <td class="px-3 py-3 highlight-cell">Retail Partnership Pitch Executed. <span class="font-bold">Min. 6 products LIVE. Country 1 GTM Strategy Finalized.</span></td>
+                            </tr>
+                            <tr>
+                                <td class="px-3 py-3 whitespace-nowrap font-medium">M8-M9: Country 1 Setup & Launch</td>
+                                <td class="px-3 py-3 whitespace-nowrap">8 Weeks</td>
+                                <td class="px-3 py-3">
+                                    <span class="font-bold text-green-700">Maximize Q3 Sales Revenue:</span> Accelerate ads budget and execute the high-volume 9.9 Sales Campaign in MY/SG. Simultaneously, <span class="font-semibold">select ONE expansion country (e.g., Thailand)</span>, set up 3 top local online selling platforms (e.g., Shopee, Lazada, TikTok Shop Thailand), launch localized content, and start running localized ads.
+                                </td>
+                                <td class="px-3 py-3 highlight-cell">
+                                    <span class="font-bold">Selected Country 1 (e.g., TH) Platforms LIVE and selling.</span> Q3 Revenue Maximized via 9.9 Campaign Execution.
+                                </td>
+                            </tr>
+                            <tr class="bg-gray-200"><td colspan="4" class="px-3 py-2 font-bold text-navy-800">Q4 (M10-M12): Peak Sales & Country 2 Prep</td></tr>
+                            <tr>
+                                <td class="px-3 py-3 whitespace-nowrap font-medium">Q4 Milestones</td>
+                                <td class="px-3 py-3 whitespace-nowrap">3 Months</td>
+                                <td class="px-3 py-3">Execute 11.11 Mega Sale (Highest Revenue Target). Consolidate ROI, formalize Year 2 inventory. <span class="font-semibold">Initiate GTM planning/compliance prep for Country 2 (IND/TH/VN/PH - focus one at a time).</span></td>
+                                <td class="px-3 py-3">Maximized Q4 Revenue & <span class="font-bold">Country 2 GTM Prep Started.</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- 3. Content Mandate -->
+            <section id="content-mandate" class="section-card">
+                <h2 class="text-2xl sm:text-3xl font-bold mb-4 text-gray-800 border-b pb-2 flex items-center">
+                    <span class="accent-color text-3xl sm:text-4xl mr-3">🎬</span> 3. Content Mandate: 3-Month Bank (75+ Unique Assets)
+                </h2>
+                <p class="text-sm text-gray-700 mb-4">Banking this content allows us to run multiple A/B tests from Day 1, significantly lowering Cost Per Acquisition (CPA), and leverages authentic KOC content. <span class="font-semibold">To achieve this accelerated speed and high volume (95+ assets in 3 months), we will strategically utilize freelancers or part-timers resources to scale production rapidly.</span></p>
+                <div class="table-responsive">
+                    <table class="min-w-full divide-y divide-gray-200 rounded-lg overflow-hidden">
+                        <thead class="table-header">
+                            <tr>
+                                <th class="px-3 py-2 text-left text-xs uppercase tracking-wider">Category</th>
+                                <th class="px-3 py-2 text-left text-xs uppercase tracking-wider">Qty</th>
+                                <th class="px-3 py-2 text-left text-xs uppercase tracking-wider">Key Focus Points</th>
+                            </tr>
+                        </thead>
+                        <tbody class="bg-white divide-y divide-gray-200 table-data-body text-xs">
+                            <!-- Videos (50 Total) -->
+                            <tr>
+                                <td class="px-3 py-3 font-medium" rowspan="3">1. Video Assets (Min. 50 Total)</td>
+                                <td class="px-3 py-3">5 Hero Ads (Internal)</td>
+                                <td class="px-3 py-3">Travel, WFH, "Why Buy Local?" Trust Video (SIRIM vs. Generic), Battery Life Test.</td>
+                            </tr>
+                            <tr>
+                                <td class="px-3 py-3">25 Short Hooks (Internal)</td>
+                                <td class="px-3 py-3">Pain point/solution clips for TikTok/Reels, Unboxing Loops.</td>
+                            </tr>
+                            <tr>
+                                <td class="px-3 py-3 font-semibold">20 KOC Unit Trial (External)</td>
+                                <td class="px-3 py-3 font-semibold">
+                                    Strategy: Free units to 20 KOCs (FB/IG/XHS) in exchange for non-paid video reviews.
+                                    <span class="block mt-1 text-xs font-normal italic text-gray-700">
+                                        Remark: Secure usage rights to run these authentic videos as ads across all Meta, Google, and Marketplace platforms.
+                                    </span>
+                                </td>
+                            </tr>
+
+                            <!-- Graphics (25 Total) -->
+                            <tr>
+                                <td class="px-3 py-3 font-medium" rowspan="3">2. Mid-Effort Graphics/Photos (Min. 25 Total)</td>
+                                <td class="px-3 py-3">10 Core Product Photos</td>
+                                <td class="px-3 py-3">High-res shots, Lifestyle shots, Packaging Shot highlighting SIRIM logo.</td>
+                            </tr>
+                            <tr>
+                                <td class="px-3 py-3">5 Static Ad Banners</td>
+                                <td class="px-3 py-3">Pricing/Promo tests, Trust/Legal Banners ("100% SIRIM Approved").</td>
+                            </tr>
+                            <tr>
+                                <td class="px-3 py-3">10 Infographics</td>
+                                <td class="px-3 py-3">Tech Specs, Telco Compatibility Chart, E-Warranty Registration steps (to collect customer data).</td>
+                            </tr>
+
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- 4. Platform Readiness & Traffic Activation Summary -->
+            <section id="platforms" class="section-card">
+                <h2 class="text-2xl sm:text-3xl font-bold mb-4 text-gray-800 border-b pb-2 flex items-center">
+                    <span class="accent-color text-3xl sm:text-4xl mr-3">🛒</span> 4. Platform Readiness & Traffic Activation Summary
+                </h2>
+                <div class="table-responsive">
+                    <table class="min-w-full divide-y divide-gray-200 rounded-lg overflow-hidden">
+                        <thead class="table-header">
+                            <tr>
+                                <th class="px-3 py-2 text-left text-xs uppercase tracking-wider">Platform/Channel</th>
+                                <th class="px-3 py-2 text-left text-xs uppercase tracking-wider">Ready Status</th>
+                                <th class="px-3 py-2 text-left text-xs uppercase tracking-wider">Timing</th>
+                                <th class="px-3 py-2 text-left text-xs uppercase tracking-wider">Key Activity</th>
+                            </tr>
+                        </thead>
+                        <tbody class="bg-white divide-y divide-gray-200 table-data-body text-xs">
+                            <tr>
+                                <td class="px-3 py-3 font-medium">Core Marketplaces (Shopee MY/SG, Lazada MY/SG)</td>
+                                <td class="px-3 py-3 highlight-cell">Selling Active</td>
+                                <td class="px-3 py-3 font-semibold">Month 4</td>
+                                <td class="px-3 py-3">Launch with keyword bidding and discovery ads to gain initial sales velocity.</td>
+                            </tr>
+                             <tr>
+                                <td class="px-3 py-3 font-medium">TikTok Shop (MY/SG)</td>
+                                <td class="px-3 py-3 highlight-cell">Selling Active</td>
+                                <td class="px-3 py-3 font-semibold">Month 5</td>
+                                <td class="px-3 py-3">Paid campaign scaling to leverage short-form video content and drive direct sales.</td>
+                            </tr>
+                            <tr>
+                                <td class="px-3 py-3 font-medium">Amazon (SG & Cross-Border)</td>
+                                <td class="px-3 py-3 highlight-cell">Listings Completed</td>
+                                <td class="px-3 py-3 font-semibold">Month 6</td>
+                                <td class="px-3 py-3">Seller accounts established and product listings created for Amazon SG and international sales.</td>
+                            </tr>
+                            <tr>
+                                <td class="px-3 py-3 font-medium">IT Retail Partners (e.g., ALLIT, TiraTech)</td>
+                                <td class="px-3 py-3 highlight-cell">Exploration/Pitch</td>
+                                <td class="px-3 py-3 font-semibold">Month 6</td>
+                                <td class="px-3 py-3">Outreach and pitching to list Compex on specialized IT/gadget retail platforms.</td>
+                            </tr>
+                            <tr>
+                                <td class="px-3 py-3 font-medium">Country 1 Regional Platforms (e.g., PH/TH)</td>
+                                <td class="px-3 py-3 text-green-600 font-semibold">Setup/Launch</td>
+                                <td class="px-3 py-3 font-semibold">M8-M9</td>
+                                <td class="px-3 py-3">Setup of 3 key local eCommerce sites (e.g., Shopee/Lazada) and localized content marketing.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- 5. Financial Plan -->
+            <section id="financials" class="section-card">
+                <h2 class="text-2xl sm:text-3xl font-bold mb-4 text-gray-800 border-b pb-2 flex items-center">
+                    <span class="accent-color text-3xl sm:text-4xl mr-3">💰</span> 5. Financial Plan: Unit Economics
+                </h2>
+                <p class="text-sm text-gray-700 mb-4">This analysis ensures the final selling price covers all variable and fixed costs associated with importing, compliance, and local support, proving profitability against grey imports.</p>
+                <div class="table-responsive">
+                    <table class="min-w-full divide-y divide-gray-200 rounded-lg overflow-hidden">
+                        <thead class="table-header">
+                            <tr>
+                                <th class="px-3 py-2 text-left text-xs uppercase tracking-wider">Component</th>
+                                <th class="px-3 py-2 text-left text-xs uppercase tracking-wider">Cost Type</th>
+                                <th class="px-3 py-2 text-left text-xs uppercase tracking-wider">Input Required / Data Placeholder</th>
+                                <th class="px-3 py-2 text-left text-xs uppercase tracking-wider">Notes</th>
+                            </tr>
+                        </thead>
+                        <tbody class="bg-white divide-y divide-gray-200 table-data-body text-xs">
+                            <!-- Costs -->
+                            <tr><td class="px-3 py-3 font-medium">Factory Cost (FOB Shenzhen)</td><td class="px-3 py-3">Variable</td><td class="px-3 py-3 font-mono text-blue-600">[Unit Cost per device]</td><td class="px-3 py-3">The direct cost of the product from the OEM supplier.</td></tr>
+                            <tr><td class="px-3 py-3 font-medium">Shipping + Insurance</td><td class="px-3 py-3">Variable</td><td class="px-3 py-3 font-mono text-blue-600">[Per unit freight cost]</td><td class="px-3 py-3">Cost of transporting the goods from China to Malaysia/Singapore, calculated per unit.</td></tr>
+                            <tr><td class="px-3 py-3 font-medium">Import Duty (MY)</td><td class="px-3 py-3">Fixed (on value)</td><td class="px-3 py-3 font-mono text-blue-600">[Duty % based on HS Code]</td><td class="px-3 py-3">Typically 0% to 10%. Must confirm the final HS Code to verify duty-free status for routers.</td></tr>
+                            <tr><td class="px-3 py-3 font-medium">Sales Tax (SST) on Import (MY)</td><td class="px-3 py-3">Fixed (on value)</td><td class="px-3 py-3 font-semibold">10% (Applied on total landed value)</td><td class="px-3 py-3">Paid upon customs clearance in Malaysia.</td></tr>
+                            <!-- TLC -->
+                            <tr class="total-row"><td class="px-3 py-3 font-extrabold">True Landed Cost (TLC)</td><td class="px-3 py-3 font-extrabold">Total</td><td class="px-3 py-3 font-mono text-green-700">[Sum of all costs above]</td><td class="px-3 py-3 font-medium">This is the minimum cost before marketing, overhead, or profit.</td></tr>
+                            <!-- Overheads/Margin -->
+                            <tr><td class="px-3 py-3 font-medium">Marketing Cost (CPA)</td><td class="px-3 py-3">Variable</td><td class="px-3 py-3 font-mono text-blue-600">[Target CPA per sale]</td><td class="px-3 py-3">Budgeted cost to acquire one customer via paid ads.</td></tr>
+                            <tr><td class="px-3 py-3 font-medium">Platform Fees</td><td class="px-3 py-3">Variable</td><td class="px-3 py-3 font-mono text-blue-600">[Platform fee %]</td><td class="px-3 py-3">Varies by platform/Mall status (e.g., 5-8% on Shopee/Lazada).</td></tr>
+                            <tr><td class="px-3 py-3 font-medium">Warranty/Returns Reserve</td><td class="px-3 py-3">Fixed (on value)</td><td class="px-3 py-3 font-mono text-blue-600">[Percentage to cover 1-to-1 swaps]</td><td class="px-3 py-3">Budget allocated for replacement costs (warranty logistics).</td></tr>
+                            <tr><td class="px-3 py-3 font-medium">Target Net Margin</td><td class="px-3 py-3">Fixed</td><td class="px-3 py-3 font-semibold">20% of Final Selling Price</td><td class="px-3 py-3">The required profit for R&D reinvestment and business growth.</td></tr>
+                            <!-- Final Price -->
+                            <tr class="total-row"><td class="px-3 py-3 font-extrabold text-blue-800">Final Selling Price</td><td class="px-3 py-3 font-extrabold text-blue-800">Output</td><td class="px-3 py-3 font-mono text-blue-800">[TLC + all variable/fixed costs]</td><td class="px-3 py-3 font-medium text-blue-800">The price must be profitable and position us competitively against grey imports.</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- 6. Critical Risk Management -->
+            <section id="risks" class="section-card">
+                <h2 class="text-2xl sm:text-3xl font-bold mb-4 text-gray-800 border-b pb-2 flex items-center">
+                    <span class="accent-color text-3xl sm:text-4xl mr-3">⚠️</span> 6. Critical Risk Management
+                </h2>
+                <div class="table-responsive">
+                    <table class="min-w-full divide-y divide-gray-200 rounded-lg overflow-hidden">
+                        <thead class="table-header">
+                            <tr>
+                                <th class="px-3 py-2 text-left text-xs uppercase tracking-wider">Risk</th>
+                                <th class="px-3 py-2 text-left text-xs uppercase tracking-wider">The Problem</th>
+                                <th class="px-3 py-2 text-left text-xs uppercase tracking-wider">Your Strategic Fix</th>
+                            </tr>
+                        </thead>
+                        <tbody class="bg-white divide-y divide-gray-200 table-data-body text-xs">
+                            <tr>
+                                <td class="px-3 py-3 font-medium text-red-600">1. The "Same Casing" Issue</td>
+                                <td class="px-3 py-3 text-gray-700">Consumers spot the identical hardware sold cheaper on AliExpress.</td>
+                                <td class="px-3 py-3 font-medium">Fix: Implement local sticker/branding immediately. Consider requesting a custom color (e.g., Matte Black) for the second OEM batch to physically differentiate.</td>
+                            </tr>
+                            <tr>
+                                <td class="px-3 py-3 font-medium text-red-600">2. Firmware Security</td>
+                                <td class="px-3 py-3 text-gray-700">China firmware might have backdoors or poor translation.</td>
+                                <td class="px-3 py-3 font-medium">Fix: Leverage Compex's engineering credibility. Our USP: "Compex Engineers have audited the device security," ensuring stable, safe, and localized firmware for users.</td>
+                            </tr>
+                            <tr>
+                                <td class="px-3 py-3 font-medium text-red-600">3. Warranty Logistics</td>
+                                <td class="px-3 py-3 text-gray-700">Sending broken units back to China costs too much time and money.</td>
+                                <td class="px-3 py-3 font-medium">Fix: Implement a 1-to-1 swap policy for the first 3-6 months. This cost is treated as a marketing/customer acquisition expense to build immediate trust.</td>
+                            </tr>
+                            <tr>
+                                <td class="px-3 py-3 font-medium text-red-600">4. External QC Dependency</td>
+                                <td class="px-3 py-3 text-gray-700">Launching a defective batch risks immediate negative reviews.</td>
+                                <td class="px-3 py-3 font-medium">Fix: Require formal sign-off from the Operations team that the Final QC on the first imported batch is clean by Month 3, ensuring product quality before launch.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <footer class="text-center py-6 mt-8 text-gray-500 text-sm border-t border-gray-200">
+                &copy; Compex Technologies - Confidential Business Proposal | Template: Responsive Navy/Orange
+            </footer>
+
+        </div>
+    </div>
+    <script>
+        // Optional: Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                // Get the target section ID
+                const targetId = this.getAttribute('href');
+                const targetElement = document.querySelector(targetId);
+
+                if (targetElement) {
+                    // Scroll smoothly to the target element
+                    targetElement.scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
